@@ -1,0 +1,271 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "code": "1001_RICE",
+            "name": "Kolam Rice",
+            "description": "Kolam rice",
+            "quantity": 250,
+            "unit": "Kg",
+            "contributors": [
+                {
+                    "name": "Manoj Wadile",
+                    "email":"sample@gmail.com",
+                    "contact": 7777053543,
+                    "subQuantity": 100,
+                    "tower": 1,
+                    "flat": 302
+                },
+                {
+                    "name": "Ram Wadile",
+                    "email":"sample@gmail.com",
+                    "contact": 7777053543,
+                    "subQuantity": 100,
+                    "tower": 1,
+                    "flat": 302
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "code": "1002_TURDAL",
+            "name": "Tur Dal",
+            "description": "Tur dal",
+            "quantity": 60,
+            "unit": "Kg",
+            "contributors": [
+                {
+                    "name": "Johe Doe",
+                    "email":"johndoe@gmail.com",
+                    "contact": 9819786682,
+                    "subQuantity": 10,
+                    "tower": 2,
+                    "flat": 206
+                },
+                {
+                    "name": "Johe Doe",
+                    "email":"johndoe@gmail.com",
+                    "contact": 9819786682,
+                    "subQuantity": 10,
+                    "tower": 2,
+                    "flat": 206
+                },
+                {
+                    "name": "Johe Doe",
+                    "email":"johndoe@gmail.com",
+                    "contact": 9819786682,
+                    "subQuantity": 10,
+                    "tower": 2,
+                    "flat": 206
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "code": "1003_MUNGDAL",
+            "name": "Moong Dal",
+            "description": "Moong dal",
+            "quantity": 10,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 4,
+            "code": "1004_GREENPEASE",
+            "name": "Green Watana",
+            "description": "Green watana",
+            "quantity": 50,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 5,
+            "code": "1005_SPICES",
+            "name": "Garam Masala",
+            "description": "Garam masala",
+            "quantity": 2,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 6,
+            "code": "1006_KKSPICES",
+            "name": "Kitchen King Masala",
+            "description": "Kitchen king masala",
+            "quantity": 2,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 7,
+            "code": "1007_CUMIN_SEEDS",
+            "name": "Jeera (Cumin Seeds)",
+            "description": "Jeera (cumin seeds)",
+            "quantity": 2,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 8,
+            "code": "1008_MUSTARD_SEEDS",
+            "name": "Rai (Mustard Seeds)",
+            "description": "Rai (mustard seeds)",
+            "quantity": 500,
+            "unit": "Gram",
+            "contributors": []
+        },
+        {
+            "id": 9,
+            "code": "1009_BEDGI_CHILLY",
+            "name": "Bedgi Mirch",
+            "description": "Bedgi mirch",
+            "quantity": 1,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 10,
+            "code": "1010_ASAFOETIDA",
+            "name": "Hing (Asafoetida)",
+            "description": "Hing (asafoetida)",
+            "quantity": 500,
+            "unit": "Gram",
+            "contributors": []
+        },
+        {
+            "id": 11,
+            "code": "1011_TURMERIC",
+            "name": "Haldi (Turmeric)",
+            "description": "Haldi (turmeric)",
+            "quantity": 2,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 12,
+            "code": "1012_CORIANDER_POWDER",
+            "name": "Dhaniya (Coriamder) Powder",
+            "description": "Dhaniya (coriamder) powder",
+            "quantity": 2,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 13,
+            "code": "1013_CUMIN_POWDER",
+            "name": "Jeera (Cumin) Powder",
+            "description": "Jeera (cumin) powder",
+            "quantity": 1,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 14,
+            "code": "1014_KASHMIRI_CHILLY",
+            "name": "Kashmiri Mirchi",
+            "description": "Kashmiri mirchi",
+            "quantity": 2,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 15,
+            "code": "1015_AGRI_MASALA",
+            "name": "Agari Masala",
+            "description": "Agari masala",
+            "quantity": 5,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 16,
+            "code": "1016_CARDAMOM_POWDER",
+            "name": "Elaichi (Cardamom) Powder",
+            "description": "Elaichi (cardamom) powder",
+            "quantity": 500,
+            "unit": "Gram",
+            "contributors": []
+        },
+        {
+            "id": 17,
+            "code": "1017_CASHEW",
+            "name": "Kaju Kani (Diced Cashew)",
+            "description": "Diced or split cashew kernels",
+            "quantity": 3,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 18,
+            "code": "1018_MELON_SEEDS",
+            "name": "Magaj (Melon Seeds)",
+            "description": "Magaj (melon seeds)",
+            "quantity": 3,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 19,
+            "code": "1019_CASHEW_SPLIT",
+            "name": "Kaju Pakli (Cashew Split)",
+            "description": "Kaju Pakli (Cashew Split)",
+            "quantity": 3,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 20,
+            "code": "1020_ALMOND",
+            "name": "Badam (Almond)",
+            "description": "Badam (Almond)",
+            "quantity": 3,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 21,
+            "code": "1021_ALMOND",
+            "name": "Kishmish (Raisins)",
+            "description": "Badam (Almond)",
+            "quantity": 3,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 22,
+            "code": "1022_SALT",
+            "name": "Namak (TATA Salt)",
+            "description": "Namak (TATA salt)",
+            "quantity": 10,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 23,
+            "code": "1023_NIRMA_POWDER",
+            "name": "Nirma Powder",
+            "description": "Nirma detergent powder",
+            "quantity": 10,
+            "unit": "Kg",
+            "contributors": []
+        },
+        {
+            "id": 24,
+            "code": "1024_CLOTHS",
+            "name": "Phadka (Cleaning Cloths)",
+            "description": "Phadka (cleaning cloths)",
+            "quantity": 10,
+            "unit": "Pcs",
+            "contributors": []
+        },
+        {
+            "id": 25,
+            "code": "1025_MATCH_BOX",
+            "name": "Matchbox",
+            "description": "Matchbox",
+            "quantity": 1,
+            "unit": "Pcs",
+            "contributors": []
+        }
+    ]
+}
